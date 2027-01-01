@@ -1,3 +1,9 @@
+# LogeMods · RimWorld
+
+| Mod | Status | Download |
+|---|---|---|
+| Quiet Time Controls 0.1.0 | Development beta — Deck and game runtime unverified | [Mod ZIP](https://github.com/LogeMods/LogeMods-RimWorld/releases/download/quiet-time-controls-v0.1.0-dev-beta/LogeMods.QuietTimeControls_0.1.0-dev-beta.zip) · [Release notes](https://github.com/LogeMods/LogeMods-RimWorld/releases/tag/quiet-time-controls-v0.1.0-dev-beta) |
+
 # Quiet Time Controls — LogeMods
 
 **0.1.0 development beta · RimWorld 1.7 (tested against 1.7.5041 rev1065 references) · Harmony 1.7 required**
