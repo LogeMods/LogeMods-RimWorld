@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Quiet Time Controls - LogeMods [Development Beta]</name>
+  <author>LogeMods</author>
+  <packageId>logemods.quiettimecontrols</packageId>
+  <modVersion>0.1.0</modVersion>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</downloadUrl></li>
+  </modDependencies>
+  <loadAfter><li>brrainz.harmony</li><li>Ludeon.RimWorld</li></loadAfter>
+  <description>Experimental time-control rumble suppression for Steam Deck. No global haptic/audio or gameplay changes. Compiled and instruction-tested; game/Deck runtime unverified. Only use with a disposable test colony.
+  
+DE: Experimenteller Mod gegen Vibrationen der Zeitsteuerung. Keine globale Änderung von Haptik oder Ton. Kompiliert und Anweisungen geprüft; noch kein Spiel- oder Steam-Deck-Test.</description>
+</ModMetaData>
